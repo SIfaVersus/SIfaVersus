@@ -36,11 +36,13 @@ My focus is on bridging business needs with technology to create practical, effi
 
 | Project | Description |
 |---------|-------------|
-| [SYNTRA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/SYNTRA.md) | Business operating system for consulting firms |
-| [FRIDAY](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/FRIDAY.md) | Local-first personal AI assistant |
-| [NORIA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/NORIA.md) | AI-powered email campaign management |
-| [DOMA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/DOMA.md) | Real estate discovery platform |
-| [ROAVIA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/ROAVIA.md) | Personalised travel planning platform |
+| [SYNTRA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/SYNTRA.md) | Business Operating System for organizational management and operational workflows |
+| [ORDYNEX](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/ORDYNEX.md) | Consulting management platform with secure, multi-tenant workspaces |
+| [TREVYON](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/TREVYON.md) | Enterprise project and portfolio management platform |
+| [FRIDAY](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/FRIDAY.md) | Local-first personal AI assistant with voice interaction |
+| [NORIA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/NORIA.md) | AI-powered email campaign and contact management |
+| [DOMA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/DOMA.md) | Real estate discovery and property presentation platform |
+| [ROAVIA](https://github.com/SIfaVersus/project-portfolio/blob/main/projects/ROAVIA.md) | Personalised travel planning and destination discovery platform |
 
 **[Explore my full project portfolio](https://github.com/SIfaVersus/project-portfolio)**
 
